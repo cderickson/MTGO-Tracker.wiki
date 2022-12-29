@@ -1,6 +1,7 @@
 # Save/Delete Session Data
-* **File => Save Data**
-* **Data => Delete Saved Session**
+**File -> Save Data**
+
+**Data -> Delete Saved Session**
 <br><br>
 
 All tabular data and setting information is saved to the **/save** folder.
@@ -9,7 +10,7 @@ All tabular data and setting information is saved to the **/save** folder.
 All previously imported GameLog and DraftLog files are copied and saved to the **/gamelogs** folder and **/draftlogs** folder, respectively.
 
 # Exporting Tables
-* **Export -> Export to CSV/Excel -> Select Table to Export**
+**Export -> Export to CSV/Excel -> Select Table to Export**
 <br><br>
 
 MTGO-Tracker creates (5) tables: 'Matches', 'Games', 'Plays', 'Drafts', 'Draft Picks'. Any or all of these tables can be saved as either .csv or .xlsx files. Filtered tables can also be exported.
@@ -17,7 +18,7 @@ MTGO-Tracker creates (5) tables: 'Matches', 'Games', 'Plays', 'Drafts', 'Draft P
 Exported files are saved to the **/export** folder by default.
 
 # Exporting Tables (Inverse Joined)
-* **Export -> Export to CSV/Excel -> Any Inverse Join Option**
+**Export -> Export to CSV/Excel -> Any Inverse Join Option**
 <br><br>
 
 MTGO randomly sets each player to P1 or P2 at the beginning of each match. This makes it difficult to view data for specific players.
