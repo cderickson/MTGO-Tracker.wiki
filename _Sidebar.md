@@ -1,5 +1,5 @@
 # Overview
-[Home](https://github.com/cderickson/MTGO-Tracker/wiki)
+**[Home](https://github.com/cderickson/MTGO-Tracker/wiki)**
 ### [Getting Started](https://github.com/cderickson/MTGO-Tracker/wiki/Getting-Started)
 # Data Manipulation
 ### [Column Descriptions](https://github.com/cderickson/MTGO-Tracker/wiki/Column-Descriptions)
