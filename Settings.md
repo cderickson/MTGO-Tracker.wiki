@@ -1,6 +1,6 @@
 # Import Folders
 
-**Data => Set Default Import Folders**
+**Data -> Set Default Import Folders**
 <br><br>
 
 **MTGO default GameLog location:**
