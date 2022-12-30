@@ -23,7 +23,7 @@ Exported files are saved to the **/export** folder by default.
 * **Large:** 1750x750px
 
 # Hero
-**Data => Set Default Hero**
+**Data -> Set Default Hero**
 <br><br>
 
 Set the default Hero to your MTGO username. This will move your username into the P1 column by default, making the tables more readable. Applying this setting will also activate the Statistics window, allowing you to view dashboards with data shown from the Hero's perspective.
