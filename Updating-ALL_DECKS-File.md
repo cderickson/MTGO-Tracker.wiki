@@ -1,10 +1,10 @@
 # Overview
 The ALL_DECKS utility file for MTGO-Tracker is required for 'Best Guess Deck Name' functionality. This file is updated monthly.
 
-# How to Update
-Replace the <b>ALL_DECKS_YYYY-MM</b> file. The older file can be deleted.
-
-Confirm the file is up-to-date in the <b>'Best Guess Deck Name'</b> update window:
+# How to Update 
+* **[Download](https://github.com/cderickson/MTGO-Tracker/blob/main/ALL_DECKS_2022-12?raw=true)** the most recent <b>ALL_DECKS_YYYY-MM</b> file.
+* Copy it to the root MTGO-Tracker folder. The older file can be deleted.
+* Confirm the file is up-to-date in the <b>'Best Guess Deck Name'</b> update window.
 <p><img src="https://github.com/cderickson/MTGO-Tracker/blob/main/readme_img2.png?raw=true"></p>
 
 # Process to Generate File
