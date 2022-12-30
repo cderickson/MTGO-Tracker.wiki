@@ -2,6 +2,8 @@
 **[Home](https://github.com/cderickson/MTGO-Tracker/wiki)**
 
 **[Getting Started](https://github.com/cderickson/MTGO-Tracker/wiki/Getting-Started)**
+
+**[Updating MTGO-Tracker](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-MTGO-Tracker)**
 # Data Manipulation
 **[Column Descriptions](https://github.com/cderickson/MTGO-Tracker/wiki/Column-Descriptions)**
 
