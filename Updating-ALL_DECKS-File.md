@@ -5,7 +5,7 @@ The ALL_DECKS utility file for MTGO-Tracker is required for 'Best Guess Deck Nam
 Replace the <b>ALL_DECKS_YYYY-MM</b> file. The older file can be deleted.
 
 Confirm the file is up-to-date in the <b>'Best Guess Deck Name'</b> update window:
-<p><img src="https://github.com/cderickson/MTGO-Tracker-ALL_DECKS/blob/main/readme_image2.JPG?raw=true"></p>
+<p><img src="https://github.com/cderickson/MTGO-Tracker/blob/main/readme_img2.PNG?raw=true"></p>
 
 # Process to Generate File
 Decklists are [scraped](https://github.com/cderickson/Scripts/blob/main/mtg-goldfish-lists.py) from [MTG Goldfish](https://www.mtggoldfish.com/metagame/) and stored as .txt files separated by Month and Format. These lists are then stored in a Python dictionary against which MTGO-Tracker can compare the cards it 'sees' being played in a match.
@@ -25,4 +25,4 @@ It is recommended to check and revise deck names for accuracy and consistency.
 Limited matches will simply be named according to the colors they play.
 
 MTGO-Tracker can not distinguish between constructed and limited matches. Be sure to update the format of your limited matches before running 'Best Guess Deck Name' or your limited matches will likely get updated with Standard format deck names.
-<p><img src="https://github.com/cderickson/MTGO-Tracker-ALL_DECKS/blob/main/readme_image3.JPG?raw=true"></p>
+<p><img src="https://github.com/cderickson/MTGO-Tracker/blob/main/readme_img3.PNG?raw=true"></p>
