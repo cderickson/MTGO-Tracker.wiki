@@ -4,6 +4,8 @@
 **[Getting Started](https://github.com/cderickson/MTGO-Tracker/wiki/Getting-Started)**
 
 **[Updating MTGO-Tracker](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-MTGO-Tracker)**
+
+**[Updating ALL_DECKS File](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-ALL_DECKS-File)**
 # Data Manipulation
 **[Column Descriptions](https://github.com/cderickson/MTGO-Tracker/wiki/Column-Descriptions)**
 
