@@ -25,4 +25,4 @@ It is recommended to check and revise deck names for accuracy and consistency.
 Limited matches will simply be named according to the colors they play.
 
 MTGO-Tracker can not distinguish between constructed and limited matches. Be sure to update the format of your limited matches before running 'Best Guess Deck Name' or your limited matches will likely get updated with Standard format deck names.
-<p><img src="https://github.com/cderickson/MTGO-Tracker/blob/main/readme_img3.PNG?raw=true"></p>
+<p><img src="https://github.com/cderickson/MTGO-Tracker/blob/main/readme_img3.png?raw=true"></p>
