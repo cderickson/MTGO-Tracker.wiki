@@ -5,7 +5,7 @@
 
 **[Updating MTGO-Tracker](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-MTGO-Tracker)**
 
-**[Updating ALL_DECKS File](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-ALL_DECKS-File)**
+**[Updating Auxiliary Files](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-ALL_DECKS-File)**
 # Data Manipulation
 **[Column Descriptions](https://github.com/cderickson/MTGO-Tracker/wiki/Column-Descriptions)**
 
