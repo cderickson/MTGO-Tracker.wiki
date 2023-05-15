@@ -1,13 +1,18 @@
 # Overview
-The ALL_DECKS utility file for MTGO-Tracker is required for 'Best Guess Deck Name' functionality. This file is updated monthly.
+Auxiliary Files are supplementary files required for certain functions:
+* MULTIFACED_CARDS.txt: List of multi-faced cards required for GameLog parsing function. This list is scraped from Scryfall API.
+* ALL_DECKS: Sample decklist file required for 'Best Guess Deck Name' function. This file is updated monthly.
+* INPUT_OPTIONS.txt: List of formats, event types, etc. for menu options.
 
 # How to Update 
-* **[Download](https://github.com/cderickson/MTGO-Tracker/blob/main/ALL_DECKS_2022-12?raw=true)** the most recent <b>ALL_DECKS_YYYY-MM</b> file.
-* Copy it to the root MTGO-Tracker folder. The older file can be deleted.
+* Update these files by going to <b>Data -> Update Auxiliary Files</b>. 
+* * This will download the latest versions of the auxiliary files from the MTGO-Tracker GitHub repository.
+* * This should be run every month or so (the ALL_DECKS file is updated at the beginning of every month).
+* * The previous version of these files will be renamed and stored in case there is a problem with the new files.
 * Confirm the file is up-to-date in the <b>'Best Guess Deck Name'</b> update window.
 <p><img src="https://github.com/cderickson/MTGO-Tracker/blob/main/readme_img2.png?raw=true"></p>
 
-# Process to Generate File
+# Process to Generate ALL_DECKS File
 Decklists are **[scraped](https://github.com/cderickson/Scripts/blob/main/mtg-goldfish-lists.py)** from **[MTG Goldfish](https://www.mtggoldfish.com/metagame/)** and stored as .txt files separated by Month and Format. These lists are then stored in a Python dictionary against which MTGO-Tracker can compare the cards it 'sees' being played in a match.
 
 MTGO-Tracker will then calculate the 'most similar' decklist and update your database with that deck name.
