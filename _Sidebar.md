@@ -7,7 +7,7 @@
 
 **[Updating Auxiliary Files](https://github.com/cderickson/MTGO-Tracker/wiki/Updating-Auxiliary-Files)**
 # Data Manipulation
-**[Data Dictionary](https://github.com/cderickson/MTGO-Tracker/wiki/Column-Descriptions)**
+**[Data Dictionary](https://github.com/cderickson/MTGO-Tracker/wiki/Data-Dictionary)**
 
 **[Data Cleaning](https://github.com/cderickson/MTGO-Tracker/wiki/Data-Cleaning-Methods)**
 # Data Exploration
